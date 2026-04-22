@@ -1,0 +1,20 @@
+{
+  "name": "riscv-extension-landscape",
+  "version": "1.0.0",
+  "description": "RISC-V Extension Landscape analysis: parsing, ISA cross-reference, and graph",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "tier1": "node --input-type=module --eval \"import { runTier1 } from './src/tier1.js'; await runTier1();\"",
+    "tier2": "node --input-type=module --eval \"import { runTier2 } from './src/tier2.js'; await runTier2();\"",
+    "tier3": "node --input-type=module --eval \"import { runTier3 } from './src/tier3.js'; await runTier3();\"",
+    "test": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js"
+  },
+  "jest": {
+    "transform": {}
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
